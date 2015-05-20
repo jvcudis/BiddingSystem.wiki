@@ -1,5 +1,3 @@
-### User Role API Endpoints
-
 **URL**
 
     /user_roles
