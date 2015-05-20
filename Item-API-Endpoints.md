@@ -22,7 +22,7 @@ Retrieves all items.
 
 **DESCRIPTION**
 
-Retrieves item data according to it's id.
+Retrieves item data according to item id.
 		
 -----------------------------------------
 
@@ -36,13 +36,13 @@ Retrieves item data according to it's id.
 
 **DESCRIPTION**
 
-Retrieves the item's owner data according to the item's id.
+Retrieves the item's owner (seller) data according to the user id.
 
 -----------------------------------------
 
 **URL**
 		
-    /users
+    /items
 		
 **METHOD**
 		
@@ -75,7 +75,7 @@ Creates an item.
 
 **DESCRIPTION**
 
-Updates the item according to it's id.
+Updates an item according to the item id.
 
 **JSON PARAMS**
 
@@ -100,6 +100,6 @@ Updates the item according to it's id.
 
 **DESCRIPTION**
 
-Deletes an item according to it's id.
+Deletes an item according to the item id.
 
 -----------------------------------------
