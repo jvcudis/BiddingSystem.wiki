@@ -36,7 +36,7 @@ Retrieves all user roles. In this case:
 
 **DESCRIPTION**
 
-Retrieves the role data according to it's id.
+Retrieves the role data according to the role id.
 		
 -----------------------------------------
 
@@ -50,6 +50,6 @@ Retrieves the role data according to it's id.
 
 **DESCRIPTION**
 
-Retrieves the role data according to it's name.
+Retrieves the role data according to role name.
 
 -----------------------------------------
