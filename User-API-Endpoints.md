@@ -22,7 +22,7 @@ Retrieves all users.
 
 **DESCRIPTION**
 
-Retrieves user date according to it's id.
+Retrieves user data according to the user id.
 		
 -----------------------------------------
 
@@ -36,7 +36,7 @@ Retrieves user date according to it's id.
 
 **DESCRIPTION**
 
-Retrieves the user's role date according to the user's id.
+Retrieves the user's role data according to the role id.
 
 -----------------------------------------
 
@@ -74,7 +74,7 @@ Creates a user.
 
 **DESCRIPTION**
 
-Updates the user according to it's id.
+Updates a user according to user id.
 
 **JSON PARAMS**
 
@@ -98,6 +98,6 @@ Updates the user according to it's id.
 
 **DESCRIPTION**
 
-Deletes a user date according to it's id.
+Deletes a user date according to the user id.
 
 -----------------------------------------
