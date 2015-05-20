@@ -98,6 +98,6 @@ Updates a user according to user id.
 
 **DESCRIPTION**
 
-Deletes a user data according to the user id.
+Deletes a user according to the user id.
 
 -----------------------------------------
