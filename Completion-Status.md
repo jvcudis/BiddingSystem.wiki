@@ -1,30 +1,21 @@
-WHAT WE HAVE DONE:
-Functional Requirements: 
-       User: can bid a new price to products. 
-       Admin: can create new product, view-update  product.
-Non-functional Requirements:
-​       Database: MySQL
-       Persistent Layer: uses Hibernate.
-                Implement 3 layer model
-                      - Presentation layer 
-                               Deploy RESTful web service using Spring WebMVC. 
-                               Validate user request parameters. 
-                      - Business layer
-                              Use @Service to configure Service Bean. 
-                              Use @Transactional to control transaction. 
+### DONE
 
- 
-THINGS TO DO:
-       - Log duration of each processing by using Spring AOP. 
-       - Transaction management is implemented by Spring AOP. 
-       - Security management is implemented by Spring AOP + Spring Security. 
-      ​ - Mock Testing and Unit Testing
+* Spring + Hibernate + MySQL Integration + Implementation
+* RESTful API Integration + Implementation
+* Database Mappings + Object Relational Mapping
 
+### WORK IN PROGRESS
 
+* Transaction and Performance Logging using Spring AOP + AspectJ + SL4J 
 
-WHAT WE LEARNED:
-      - Configuration on POM 
-      - Creating RESTful Web Services
-      - Spring configurations​
-    ​  - Implement 3 layer model
-      - Hibernate Configuration​
+### TODOS
+
+* Spring Security Integration + Implementation
+* Unit Testing + Mock Testing
+* Exception Handling
+
+### LEARNED
+
+* Bootstrapping a Spring Application thru JavaConfig
+* Integration of the different Spring components
+* Spring Annotations
