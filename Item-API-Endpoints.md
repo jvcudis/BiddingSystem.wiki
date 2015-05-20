@@ -36,7 +36,7 @@ Retrieves item data according to it's id.
 
 **DESCRIPTION**
 
-Retrieves the item's owner data dat according to the item's id.
+Retrieves the item's owner data according to the item's id.
 
 -----------------------------------------
 
