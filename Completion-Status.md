@@ -3,6 +3,7 @@
 * Spring + Hibernate + MySQL Integration + Implementation
 * RESTful API Integration + Implementation
 * Database Mappings + Object Relational Mapping
+* Spring Security Integration + Implementation using In Memory Authentication
 
 ### WORK IN PROGRESS
 
@@ -10,7 +11,6 @@
 
 ### TODOS
 
-* Spring Security Integration + Implementation
 * Unit Testing + Mock Testing
 * Exception Handling
 
