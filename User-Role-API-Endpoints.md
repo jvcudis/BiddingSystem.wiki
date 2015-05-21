@@ -1,6 +1,6 @@
 **URL**
 
-    /user_roles
+    /api/user_roles
 
 **METHOD**
 
@@ -28,7 +28,7 @@ Retrieves all user roles. In this case:
 
 **URL**
 
-    /user_roles/{id}
+    /api/user_roles/{id}
 
 **METHOD** 
 
@@ -42,7 +42,7 @@ Retrieves the role data according to the role id.
 
 **URL**
 		
-    /user_roles/role/{name}
+    /api/user_roles/role/{name}
 		
 **METHOD**
 		
