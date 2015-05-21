@@ -1,6 +1,6 @@
 **URL**
 
-    /items
+    /api/items
 
 **METHOD**
 
@@ -14,7 +14,7 @@ Retrieves all items.
 
 **URL**
 
-    /items/{id}
+    /api/items/{id}
 
 **METHOD** 
 
@@ -28,7 +28,7 @@ Retrieves item data according to item id.
 
 **URL**
 		
-    /items/owner/{id}
+    /api/items/owner/{id}
 		
 **METHOD**
 		
@@ -42,7 +42,7 @@ Retrieves the item's owner (seller) data according to the user id.
 
 **URL**
 		
-    /items
+    /api/items
 		
 **METHOD**
 		
@@ -67,7 +67,7 @@ Creates an item.
 
 **URL**
 		
-    /items/{id}
+    /api/items/{id}
 		
 **METHOD**
 		
@@ -92,7 +92,7 @@ Updates an item according to the item id.
 
 **URL**
 
-    /items/{id}
+    /api/items/{id}
 
 **METHOD** 
 
