@@ -1,6 +1,6 @@
 **URL**
 
-    /bids
+    /api/bids
 
 **METHOD**
 
@@ -14,7 +14,7 @@ Retrieves all bids.
 
 **URL**
 
-    /bids/{id}
+    /api/bids/{id}
 
 **METHOD** 
 
@@ -28,7 +28,7 @@ Retrieves bid data according to the bid id.
 
 **URL**
 		
-    /bids/owner/{id}
+    /api/bids/owner/{id}
 		
 **METHOD**
 		
@@ -42,7 +42,7 @@ Retrieves the bid's owner (bidder) data according to the user id.
 
 **URL**
 		
-    /bids/item/{id}
+    /api/bids/item/{id}
 		
 **METHOD**
 		
@@ -56,7 +56,7 @@ Retrieves the bid's item data according to the item id.
 
 **URL**
 		
-    /bids
+    /api/bids
 		
 **METHOD**
 		
@@ -79,7 +79,7 @@ Creates a bid.
 
 **URL**
 		
-    /bids/{id}
+    /api/bids/{id}
 		
 **METHOD**
 		
@@ -102,7 +102,7 @@ Updates a bid according to the bid id.
 
 **URL**
 
-    /bids/{id}
+    /api/bids/{id}
 
 **METHOD** 
 
