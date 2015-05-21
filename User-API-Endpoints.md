@@ -1,6 +1,6 @@
 **URL**
 
-    /users
+    /api/users
 
 **METHOD**
 
@@ -14,7 +14,7 @@ Retrieves all users.
 
 **URL**
 
-    /users/{id}
+    /api/users/{id}
 
 **METHOD** 
 
@@ -28,7 +28,7 @@ Retrieves user data according to the user id.
 
 **URL**
 		
-    /users/role/{id}
+    /api/users/role/{id}
 		
 **METHOD**
 		
@@ -42,7 +42,7 @@ Retrieves the user's role data according to the role id.
 
 **URL**
 		
-    /users
+    /api/users
 		
 **METHOD**
 		
@@ -66,7 +66,7 @@ Creates a user.
 
 **URL**
 		
-    /users/{id}
+    /api/users/{id}
 		
 **METHOD**
 		
@@ -90,7 +90,7 @@ Updates a user according to user id.
 
 **URL**
 
-    /users/{id}
+    /api/users/{id}
 
 **METHOD** 
 
