@@ -4,18 +4,12 @@
 * RESTful API Integration + Implementation
 * Database Mappings + Object Relational Mapping
 * Spring Security Integration + Implementation using In Memory Authentication
+* Transaction and Performance Logging using Spring AOP + AspectJ + SL4J 
 
 ### WORK IN PROGRESS
 
-* Transaction and Performance Logging using Spring AOP + AspectJ + SL4J 
+* Unit Testing + Mock Testing
 
 ### TODOS
 
-* Unit Testing + Mock Testing
 * Exception Handling
-
-### LEARNED
-
-* Bootstrapping a Spring Application thru JavaConfig
-* Integration of the different Spring components
-* Spring Annotations
